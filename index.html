@@ -6,7 +6,7 @@
 
   <!-- Primary SEO -->
   <title>B-Side — Discover new music you'll actually love, every week</title>
-  <meta name="description" content="B-Side is a weekly music discovery app. Connect Spotify, Apple Music, or Last.fm and get a handpicked radar of new albums you don't know yet — plus new releases from artists you love and critics' best-of lists re-ranked for your taste. Discovery only. No repeats." />
+  <meta name="description" content="B-Side is a weekly music discovery app. Bring in your listening from Spotify, Apple Music, or Last.fm and get a handpicked radar of new albums you don't know yet — plus new releases from artists you love and critics' best-of lists re-ranked for your taste. Discovery only. No repeats." />
   <link rel="canonical" href="https://trybside.com/" />
   <meta name="theme-color" content="#F3EAD9" />
   <link rel="icon" href="assets/app-icon-ios.png" />
@@ -37,10 +37,13 @@
     "name": "B-Side",
     "applicationCategory": "MusicApplication",
     "operatingSystem": "iOS, Android",
-    "description": "B-Side is a weekly music discovery app. Connect Spotify, Apple Music, or Last.fm and receive a handpicked radar of new albums you don't already know, plus new releases from artists you love and critics' best-of lists re-ranked for your taste.",
+    "description": "B-Side is a weekly music discovery app. Bring in your listening from Spotify, Apple Music, or Last.fm and receive a handpicked radar of new albums you don't already know, plus new releases from artists you love and critics' best-of lists re-ranked for your taste.",
     "url": "https://trybside.com/",
     "image": "https://trybside.com/assets/radar.png",
-    "offers": { "@type": "Offer", "category": "subscription" },
+    "offers": [
+      { "@type": "Offer", "name": "Monthly", "category": "subscription", "price": "4.99", "priceCurrency": "USD", "description": "Free for 14 days, then $4.99 a month" },
+      { "@type": "Offer", "name": "Annual", "category": "subscription", "price": "49.99", "priceCurrency": "USD", "description": "Free for 14 days, then $49.99 a year" }
+    ],
     "publisher": { "@type": "Organization", "name": "Berkeley Labs LLC" }
   }
   </script>
@@ -51,13 +54,14 @@
     "mainEntity": [
       { "@type": "Question", "name": "What is B-Side?", "acceptedAnswer": { "@type": "Answer", "text": "B-Side is a music discovery app that gives you a fresh, handpicked radar of new albums every week — chosen from the edges of your own taste. It also surfaces new releases from artists you already love and re-ranks critics' best-of lists for you. It focuses only on music you don't already know." } },
       { "@type": "Question", "name": "How does B-Side decide what to recommend?", "acceptedAnswer": { "@type": "Answer", "text": "B-Side builds a taste profile from the music services you connect (Spotify, Apple Music, Last.fm) and any artists you tell it you love. It looks beyond your top artists to the genres, eras, and adjacent corners of your taste, then finds new albums that fit — never repeating a pick you've already seen." } },
-      { "@type": "Question", "name": "Which music services can I connect, and do I need a paid subscription?", "acceptedAnswer": { "@type": "Answer", "text": "You can connect Spotify, Apple Music, and/or Last.fm to shape your recommendations — connect as many as you like. To play full albums and export playlists you use your own streaming app. You can also skip connecting and just pick a few favorite artists to get started." } },
+      { "@type": "Question", "name": "Which music services can I connect, and do I need a paid subscription?", "acceptedAnswer": { "@type": "Answer", "text": "You don't need any of them: naming a few artists you love is enough to start. To sharpen your picks, add as many as you like. Last.fm takes just your username. Apple Music connects on iPhone and iPad and needs an Apple Music subscription. For Spotify, you upload the listening history file Spotify emails you; there's no Spotify sign-in. To play full albums and export playlists, you use your own streaming app." } },
       { "@type": "Question", "name": "How is B-Side different from Spotify's Discover Weekly?", "acceptedAnswer": { "@type": "Answer", "text": "Streaming recommendations are tuned to keep you listening to what you already like. B-Side is tuned to find what you don't know yet, never repeats a recommendation, and pulls from critics' lists and new releases — not just one platform's listening signals." } },
       { "@type": "Question", "name": "What are New Releases in B-Side?", "acceptedAnswer": { "@type": "Answer", "text": "New Releases shows brand-new albums from artists you already love, surfaced the week they come out and kept for 60 days. It's a focused feed of just your artists' new music, not an overwhelming firehose of everything released." } },
       { "@type": "Question", "name": "What are Best of Lists?", "acceptedAnswer": { "@type": "Answer", "text": "B-Side takes critics' year-end and best-of lists from publications like Pitchfork, Stereogum, Rolling Stone, Paste, Consequence, and The Guardian, and re-ranks each list specifically for your taste — so you see where an album landed on the critic's list and where it ranks for you, with a personal match score." } },
       { "@type": "Question", "name": "Will adding a new music service erase my taste profile?", "acceptedAnswer": { "@type": "Answer", "text": "No. Sources are additive — each one merges in without overwriting the others. You can connect Last.fm months after Spotify and keep everything you've built; the recommendations just get sharper." } },
       { "@type": "Question", "name": "Can I play the music and make playlists?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open any album in your default player (Spotify or Apple Music), and turn a week's radar or any list into a real playlist you can press play on." } },
-      { "@type": "Question", "name": "What platforms is B-Side available on?", "acceptedAnswer": { "@type": "Answer", "text": "B-Side is a mobile app for iOS and Android." } }
+      { "@type": "Question", "name": "What does B-Side cost?", "acceptedAnswer": { "@type": "Answer", "text": "Free for 14 days, then $4.99 a month or $49.99 a year. Those are US prices; your app store shows yours. Cancel anytime in your App Store or Google Play account. There's no free plan: when a trial or subscription ends, you keep the radars you already have and new ones stop." } },
+      { "@type": "Question", "name": "What platforms is B-Side available on?", "acceptedAnswer": { "@type": "Answer", "text": "B-Side is a mobile app for iPhone, iPad, and Android, on the App Store and Google Play." } }
     ]
   }
   </script>
@@ -122,7 +126,7 @@
         <div class="step plate plate--rivets">
           <div class="step__n">1</div>
           <h3 class="h3">Connect your music</h3>
-          <p>Link Spotify, Apple Music, or Last.fm — or just tell us a few artists you love. The more you connect, the sharper it gets.</p>
+          <p>Bring in Spotify, Apple Music, or Last.fm — or just tell us a few artists you love. The more you add, the sharper it gets.</p>
         </div>
         <div class="step plate plate--rivets">
           <div class="step__n">2</div>
@@ -296,7 +300,7 @@
         </details>
         <details>
           <summary>Which services can I connect, and do I need a paid subscription?</summary>
-          <p>You can connect Spotify, Apple Music, and/or Last.fm to shape your recommendations — as many as you like. To play full albums and export playlists, you use your own streaming app. You can also skip connecting and just pick a few favorite artists to start.</p>
+          <p>You don't need any of them: naming a few artists you love is enough to start. To sharpen your picks, add as many as you like. Last.fm takes just your username. Apple Music connects on iPhone and iPad and needs an Apple Music subscription. For Spotify, you upload the listening history file Spotify emails you; there's no Spotify sign-in. To play full albums and export playlists, you use your own streaming app.</p>
         </details>
         <details>
           <summary>How is this different from Discover Weekly?</summary>
@@ -320,7 +324,7 @@
         </details>
         <details>
           <summary>What does it cost?</summary>
-          <p><span class="placeholder">[Pricing copy — fill in: trial length + monthly/annual price.]</span> Cancel anytime.</p>
+          <p>Free for 14 days, then $4.99 a month or $49.99 a year. Those are US prices; your app store shows yours. Cancel anytime in your App Store or Google Play account. There's no free plan: when a trial or subscription ends, you keep the radars you already have and new ones stop.</p>
         </details>
         <details>
           <summary>What do you do with my listening data?</summary>
@@ -328,7 +332,7 @@
         </details>
         <details>
           <summary>What platforms is B-Side on?</summary>
-          <p>B-Side is a mobile app for iOS and Android. <span class="placeholder">[Add store links when live.]</span></p>
+          <p>B-Side is a mobile app for iPhone, iPad, and Android. Get it on the <a href="https://apps.apple.com/us/app/b-side-album-discovery/id6775243746">App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.berkeleylabs.bside">Google Play</a>.</p>
         </details>
       </div>
     </div>
