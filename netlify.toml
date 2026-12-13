@@ -25,6 +25,15 @@
   [headers.values]
     Content-Type = "application/json"
 
+# The repo's own notes aren't part of the site. The root is published as it is, so README.md was served
+# at trybside.com/README.md: it names the vendors behind the app and calls the legal pages first drafts
+# (found Dec 13, 2026). A 404 for that path, with the home page for anyone who lands there.
+[[redirects]]
+  from = "/README.md"
+  to = "/index.html"
+  status = 404
+  force = true
+
 # One-click email unsubscribe → the Cloud Function (proxied so the URL stays trybside.com).
 [[redirects]]
   from = "/unsubscribe"
