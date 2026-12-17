@@ -34,9 +34,17 @@
   status = 404
   force = true
 
-# One-click email unsubscribe → the Cloud Function (proxied so the URL stays trybside.com).
+# The pages our emails link to: Cloud Functions, proxied so the address stays trybside.com.
+# Unsubscribing (every listener email):
 [[redirects]]
   from = "/unsubscribe"
   to = "https://us-central1-bside-1e8b9.cloudfunctions.net/unsubscribeEmail"
+  status = 200
+  force = true
+
+# The answers in the trial check-in ("How's it going so far?"):
+[[redirects]]
+  from = "/checkin"
+  to = "https://us-central1-bside-1e8b9.cloudfunctions.net/checkinAnswer"
   status = 200
   force = true
